@@ -1,0 +1,9 @@
+/* Leaflet CSS is imported in main.jsx/App.jsx to avoid resolution errors */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #020617;
+  color: white;
+}
